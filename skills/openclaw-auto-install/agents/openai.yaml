@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw 自动安装"
+  short_description: "在 macOS 上自动安装并验证 OpenClaw (Node 24)"
+  default_prompt: "严格按步骤安装 Node 24、安装 OpenClaw、配置并启动，输出诊断结果。"
